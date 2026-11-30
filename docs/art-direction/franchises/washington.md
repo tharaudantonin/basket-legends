@@ -68,7 +68,7 @@ Les quatre couleurs et leurs valeurs HEX sont celles du registre canonique `data
 - étoile intégrée au sommet ou en réserve dans la partie supérieure, sans ressembler à un insigne officiel ;
 - base du symbole simplifiée en quelques lignes horizontales évoquant une esplanade ou un socle architectural ;
 - wordmark « WASHINGTON » au-dessus ou à côté du symbole selon le format ;
-- wordmark « CAPITALS » comme inscription principale, en capitales robustes et légèrement condensées ;
+- wordmark « MONUMENTS » comme inscription principale, en capitales robustes et légèrement condensées ;
 - composition principale privilégiant un emblème autonome plutôt qu'un écusson complexe.
 
 **Proportions de départ :**
@@ -89,7 +89,7 @@ Monogramme **W** original, construit avec des diagonales franches et une géomé
 
 ### 4.4. Wordmark
 
-« CAPITALS » en capitales, sans-serif sportive, épaisse et légèrement condensée. « WASHINGTON » peut être placé au-dessus dans une taille plus petite et avec un espacement accru. Les terminaisons peuvent être angulaires, mais le lettrage doit rester lisible et ne pas imiter les wordmarks des franchises existantes.
+« MONUMENTS » en capitales, sans-serif sportive, épaisse et légèrement condensée. « WASHINGTON » peut être placé au-dessus dans une taille plus petite et avec un espacement accru. Les terminaisons peuvent être angulaires, mais le lettrage doit rester lisible et ne pas imiter les wordmarks des franchises existantes.
 
 ### 4.5. Variantes et règles
 
@@ -238,7 +238,7 @@ Les slogans et rituels sont des propositions, pas des éléments validés.
 
 - **Avatar :** Monument Star ou monogramme W.
 - **Carte de franchise :** emblème, wordmark et palette ; photographie ou illustration originale de la salle.
-- **Bannière :** wordmark CAPITALS avec lignes architecturales verticales.
+- **Bannière :** wordmark MONUMENTS avec lignes architecturales verticales.
 - **Avant-match :** fond Navy, titrage White, accent Red ; animation du symbole en géométrie simple.
 - **Scoreboard :** couleurs fonctionnelles communes à Basket Legends, avec Navy comme couleur d'équipe et Red comme accent.
 - **Réseaux sociaux :** compositions nettes, titres sans-serif, cadres géométriques et étoiles utilisées avec retenue.
@@ -287,6 +287,7 @@ Les slogans et rituels sont des propositions, pas des éléments validés.
 | 2026-11-17 | Statement rouge avec accents Navy et White | Validée dans son principe |
 | 2026-11-17 | Cols unis d'une seule couleur | Règle impérative |
 | 2026-11-24 | Nom de franchise : Washington Monuments (remplace Washington Capitals) ; identifiant et palette inchangés | Validé |
+| 2026-11-30 | Wordmark « MONUMENTS » (remplace « CAPITALS ») ; titres et inscriptions des SVG concept V1 renommés | Validé (demande de l'utilisateur) |
 
 ## 14. Synthèse des décisions et propositions
 
